@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hey folks, I'm CynthiaBaker60910 🌙
 
-<!--
-**CynthiaBaker60910/CynthiaBaker60910** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student. I break things, then fix them.
 
-Here are some ideas to get you started:
+**Things I build with:** `TypeScript & React` · `JavaScript` · `HTML & CSS` · `R` · `PHP`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### On my radar
+
+- databases
+- APIs
+- debugging
+
+### These days
+
+- 📍 Around Portland USA
+- 🧪 Exploring automation
+
+### Off-screen
+
+- Big on origami
+- Will happily debate editor themes
+
+### A few things about me
+
+- 📍 Based in Portland USA
+- 🎯 Interested in databases and APIs
+- 🔭 Currently building a bot for personal use
